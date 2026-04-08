@@ -1,0 +1,97 @@
+# =========================
+# 🔐 ENV FILES (IMPORTANT)
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# 📦 NODE (Backend + Frontend)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+.out/
+
+# Vite cache
+.vite/
+
+# Logs
+logs/
+*.log
+
+# =========================
+# ⚛️ FRONTEND (React/Vite)
+# =========================
+chronoweave-frontend/node_modules/
+chronoweave-frontend/dist/
+
+# =========================
+# 🧠 BACKEND (Node)
+# =========================
+chronoweave-backend/node_modules/
+
+# =========================
+# 🐍 PYTHON (AI ENGINE)
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+.venv/
+chronoweave-backend/ai-engine/venv/
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# =========================
+# 🐳 DOCKER
+# =========================
+.dockerignore
+
+# =========================
+# 💻 OS FILES
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# 🧪 TEST / CACHE
+# =========================
+coverage/
+.cache/
+.pytest_cache/
+
+# =========================
+# 🧠 IDE FILES
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# 🔑 SECRET FILES
+# =========================
+*.pem
+*.key
+*.crt
+
+# =========================
+# TEMP FILES
+# =========================
+tmp/
+temp/
+*.tmp
