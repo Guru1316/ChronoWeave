@@ -14,7 +14,7 @@ export const generateTimetable = async (req, res) => {
     const faculties = await Faculty.find();
     const rooms = await Room.find();
 
-    const response = await axios.post('http://127.0.0.1:8000/generate', {
+    const response = await axios.post('https://chronoweave-ai.onrender.com/generate', {
       subjects,
       faculties,
       rooms
