@@ -33,7 +33,8 @@ const frontendBuildPath = path.join(__dirname, '../../chronoweave-frontend/dist'
 app.use(express.static(frontendBuildPath));
 
 // Handle React Router wildcards
-app.get('*', (req, res) => {
+app.use((req, res, next) => {
+  if (req.method !== 'GET') return next();
   res.sendFile(path.join(frontendBuildPath, 'index.html'));
 });
 
