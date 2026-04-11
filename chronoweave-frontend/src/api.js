@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: import.meta.env.PROD ? '/api' : 'http://localhost:5000/api',
+  baseURL: import.meta.env.PROD ? '/api' : 'https://chronoweave-6zf6.onrender.com/api',
 });
 
 // Since we have an auth middleware we could use an interceptor later, 
